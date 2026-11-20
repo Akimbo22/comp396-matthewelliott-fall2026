@@ -5,6 +5,7 @@ using UnityEngine.Events;
 
 public class MainGameController : MonoBehaviour
 {
+    [SerializeField] private GameObjectEventChannel _goEvent;
     [SerializeField] private BoolEventChannel _boolEvent;
     [SerializeField] private PlayerDataSO _playerData;
     [SerializeField] private TMPro.TMP_Text _uiText;
@@ -25,6 +26,7 @@ public class MainGameController : MonoBehaviour
             TrackingTarget = playerBody.transform.GetChild(0).transform
         };
         Instantiate(_mainCam, Vector3.zero, Quaternion.identity);
+        _goEvent?.RaiseEvent(playerBody);
     }
 
     private void Update()
