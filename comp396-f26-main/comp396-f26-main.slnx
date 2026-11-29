@@ -1,5 +1,8 @@
 ﻿<Solution>
+  <Project Path="Fusion.Unity.Editor.csproj" />
+  <Project Path="Fusion.Unity.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Photon.Realtime.csproj" />
   <Project Path="Core.csproj" />
   <Project Path="TinyGiantStudio.BetterInspector.Editor.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
@@ -10,4 +13,5 @@
   <Project Path="TinyGiantStudio.BetterInspector.BetterNotes.csproj" />
   <Project Path="TinyGiantStudio.BetterInspector.csproj" />
   <Project Path="URPWizard.csproj" />
+  <Project Path="Unity.Fusion.CodeGen.csproj" />
 </Solution>
